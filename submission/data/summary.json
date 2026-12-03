@@ -1,0 +1,21 @@
+{
+  "input_file": "submission\\data\\raw_runs.jsonl",
+  "verifier_sources": [
+    "submission/verifier.py"
+  ],
+  "total_calls": 45,
+  "api_errors": 0,
+  "evaluated_outputs": 45,
+  "pass_count": 8,
+  "fail_count": 37,
+  "pass_rate": 0.1778,
+  "fail_reasons": {
+    "hit_wall": 27,
+    "out_of_bounds": 5,
+    "did_not_reach_goal": 5
+  },
+  "tasks_total": 15,
+  "tasks_all_pass": 2,
+  "tasks_mixed_pass_fail": 2,
+  "tasks_all_fail": 11
+}
