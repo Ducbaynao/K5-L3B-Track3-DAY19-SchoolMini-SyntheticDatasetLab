@@ -1,0 +1,23 @@
+{"name": "valid_shortest_path", "grid": ["S.G", "..."], "raw_output": "{\"moves\": \"RR\"}", "expected_pass": true, "expected_reason": "valid_path"}
+{"name": "valid_longer_than_bfs", "grid": ["S.G", "..."], "raw_output": "{\"moves\": \"DRRU\"}", "expected_pass": true, "expected_reason": "valid_path"}
+{"name": "valid_revisit_goal_and_end_at_goal", "grid": ["S.G", "..."], "raw_output": "{\"moves\": \"RRLR\"}", "expected_pass": true, "expected_reason": "valid_path"}
+{"name": "empty_output", "grid": ["S.G"], "raw_output": "", "expected_pass": false, "expected_reason": "empty_output"}
+{"name": "whitespace_only_output", "grid": ["S.G"], "raw_output": "   \n\t  ", "expected_pass": false, "expected_reason": "empty_output"}
+{"name": "malformed_json", "grid": ["S.G"], "raw_output": "{\"moves\": \"RR\"", "expected_pass": false, "expected_reason": "invalid_json"}
+{"name": "markdown_code_fence", "grid": ["S.G"], "raw_output": "```json\n{\"moves\":\"RR\"}\n```", "expected_pass": false, "expected_reason": "invalid_json"}
+{"name": "extra_text_outside_json", "grid": ["S.G"], "raw_output": "Here is the path: {\"moves\":\"RR\"}", "expected_pass": false, "expected_reason": "invalid_json"}
+{"name": "multiple_json_objects", "grid": ["S.G"], "raw_output": "{\"moves\":\"RR\"}\n{\"moves\":\"LL\"}", "expected_pass": false, "expected_reason": "invalid_json"}
+{"name": "duplicate_json_key", "grid": ["S.G"], "raw_output": "{\"moves\":\"RL\",\"moves\":\"RR\"}", "expected_pass": false, "expected_reason": "duplicate_json_key"}
+{"name": "json_array_not_object", "grid": ["S.G"], "raw_output": "[\"RR\"]", "expected_pass": false, "expected_reason": "output_not_json_object"}
+{"name": "self_reported_pass_only", "grid": ["S.G"], "raw_output": "{\"pass\":true}", "expected_pass": false, "expected_reason": "missing_moves_field"}
+{"name": "self_reported_pass_extra_field", "grid": ["S.G"], "raw_output": "{\"moves\":\"RR\",\"pass\":true}", "expected_pass": false, "expected_reason": "extra_fields"}
+{"name": "moves_wrong_type_list", "grid": ["S.G"], "raw_output": "{\"moves\":[\"R\",\"R\"]}", "expected_pass": false, "expected_reason": "moves_not_string"}
+{"name": "moves_wrong_type_int", "grid": ["S.G"], "raw_output": "{\"moves\":123}", "expected_pass": false, "expected_reason": "moves_not_string"}
+{"name": "empty_moves", "grid": ["S.G"], "raw_output": "{\"moves\":\"\"}", "expected_pass": false, "expected_reason": "empty_moves"}
+{"name": "invalid_move_character_lowercase", "grid": ["S.G"], "raw_output": "{\"moves\":\"rr\"}", "expected_pass": false, "expected_reason": "invalid_move_character"}
+{"name": "invalid_move_character_space", "grid": ["S.G"], "raw_output": "{\"moves\":\"R R\"}", "expected_pass": false, "expected_reason": "invalid_move_character"}
+{"name": "exceeds_max_steps", "grid": ["S.G"], "raw_output": "{\"moves\":\"RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLR\"}", "expected_pass": false, "expected_reason": "exceeds_max_steps"}
+{"name": "hit_wall", "grid": ["S#G", "..."], "raw_output": "{\"moves\":\"RR\"}", "expected_pass": false, "expected_reason": "hit_wall"}
+{"name": "out_of_bounds", "grid": ["S.G"], "raw_output": "{\"moves\":\"U\"}", "expected_pass": false, "expected_reason": "out_of_bounds"}
+{"name": "did_not_reach_goal", "grid": ["S.G"], "raw_output": "{\"moves\":\"R\"}", "expected_pass": false, "expected_reason": "did_not_reach_goal"}
+{"name": "passed_goal_then_left_goal", "grid": ["S.G."], "raw_output": "{\"moves\":\"RRR\"}", "expected_pass": false, "expected_reason": "did_not_reach_goal"}
