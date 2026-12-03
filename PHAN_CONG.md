@@ -1,5 +1,8 @@
 # Phân công LAB 19 — Đức và Quân
 
+- **Đức:** Phạm Lý Ngọc Đức — MSSV: `2A202603991`.
+- **Quân:** Nguyễn Anh Quân — MSSV: `2A202603892`.
+
 ## Đề tài
 
 **Sinh và lọc lời giải tìm đường trên bản đồ lưới.**
